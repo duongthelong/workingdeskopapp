@@ -1,0 +1,115 @@
+@import "tailwindcss";
+
+@layer base {
+  :root {
+    --font-display: "Fraunces", Georgia, serif;
+    --font-sans: "Plus Jakarta Sans", system-ui, -apple-system, sans-serif;
+    --font-mono: "JetBrains Mono", ui-monospace, SFMono-Regular, monospace;
+
+    --bg-desk: #18120f;
+    --bg-wood: #211915;
+    --surface-card: #281f1a;
+    --surface-elevated: #312620;
+    --border-hairline: rgba(244, 236, 225, 0.1);
+    --text-primary: #f4ece1;
+    --text-secondary: #b5a596;
+    --accent-amber: #e59a38;
+    --accent-amber-hover: #f2ac4e;
+  }
+
+  body {
+    font-family: var(--font-sans);
+    background-color: var(--bg-desk);
+    color: var(--text-primary);
+    overflow-x: hidden;
+  }
+
+  h1, h2, .font-display {
+    font-family: var(--font-display);
+  }
+
+  .font-mono-tabular {
+    font-family: var(--font-mono);
+    font-variant-numeric: tabular-nums;
+  }
+}
+
+/* Custom subtle warm scrollbars */
+::-webkit-scrollbar {
+  width: 7px;
+  height: 7px;
+}
+
+::-webkit-scrollbar-track {
+  background: rgba(24, 18, 15, 0.4);
+}
+
+::-webkit-scrollbar-thumb {
+  background: rgba(244, 236, 225, 0.16);
+  border-radius: 9999px;
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background: rgba(229, 154, 56, 0.45);
+}
+
+/* Official Google Sign-In Material Button styling adapted cleanly for warm evening theme */
+.gsi-material-button {
+  user-select: none;
+  appearance: none;
+  background-color: #ffffff;
+  border: 1px solid rgba(244, 236, 225, 0.2);
+  border-radius: 8px;
+  box-sizing: border-box;
+  color: #1f1f1f;
+  cursor: pointer;
+  font-family: var(--font-sans);
+  font-size: 13px;
+  font-weight: 600;
+  height: 38px;
+  letter-spacing: 0.01em;
+  outline: none;
+  overflow: hidden;
+  padding: 0 14px;
+  position: relative;
+  text-align: center;
+  transition: background-color 180ms cubic-bezier(0.16, 1, 0.3, 1),
+    box-shadow 180ms cubic-bezier(0.16, 1, 0.3, 1),
+    transform 150ms cubic-bezier(0.16, 1, 0.3, 1);
+  vertical-align: middle;
+  white-space: nowrap;
+  flex-shrink: 0;
+}
+
+.gsi-material-button:hover:not(:disabled) {
+  background-color: #f7f4ef;
+  box-shadow: 0 2px 10px rgba(0, 0, 0, 0.35);
+}
+
+.gsi-material-button:active:not(:disabled) {
+  transform: translateY(1px);
+}
+
+.gsi-material-button:disabled {
+  opacity: 0.65;
+  cursor: not-allowed;
+}
+
+.gsi-material-button-content-wrapper {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 10px;
+  height: 100%;
+  width: 100%;
+}
+
+.gsi-material-button-icon {
+  height: 18px;
+  width: 18px;
+  min-width: 18px;
+}
+
+.gsi-material-button-contents {
+  white-space: nowrap;
+}

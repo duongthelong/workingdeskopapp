@@ -1,0 +1,6 @@
+{
+  "name": "Bàn Làm Việc Cá Nhân",
+  "description": "Góc bàn làm việc buổi tối tích hợp ghi chú nhanh, danh sách việc cần làm tự động tạo tập hồ sơ, lịch tháng/tuần/ngày đồng bộ Google Calendar, Pomodoro, trình phát nhạc YouTube/Spotify và Vision Board.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
